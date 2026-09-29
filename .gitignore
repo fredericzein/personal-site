@@ -1,0 +1,7 @@
+.env
+.env*.local
+unanswered.log
+node_modules
+*.zip
+.vercel
+.DS_Store
